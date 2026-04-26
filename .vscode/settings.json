@@ -1,0 +1,14 @@
+{
+  "editor.codeActionsOnSave": {
+    "source.fixAll": "explicit",
+    "source.organizeImports": "explicit",
+    "source.sortMembers": "explicit"
+  },
+  "workbench.colorCustomizations": {
+    "activityBar.background": "#1D321A",
+    "titleBar.activeBackground": "#294724",
+    "titleBar.activeForeground": "#F8FBF7",
+    "titleBar.inactiveBackground": "#1D321A",
+    "titleBar.inactiveForeground": "#F8FBF7"
+  }
+}

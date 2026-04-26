@@ -1,0 +1,41 @@
+{
+  "cli": {
+    "version": ">= 18.5.0",
+    "appVersionSource": "remote"
+  },
+  "build": {
+    "development": {
+      "developmentClient": true,
+      "distribution": "internal"
+    },
+    "preview": {
+      "distribution": "internal",
+      "env": {
+        "EXPO_PUBLIC_API_URL": "https://hrt-calendar-api.bohdankvtdev.workers.dev/api",
+        "EXPO_PUBLIC_API_HEALTH_URL": "https://hrt-calendar-api.bohdankvtdev.workers.dev/health",
+        "EXPO_PUBLIC_NEON_CONSOLE_URL": "https://console.neon.tech/",
+        "EXPO_PUBLIC_RENDER_DASHBOARD_URL": "https://hrt-calendar-api.bohdankvtdev.workers.dev/",
+        "EXPO_PUBLIC_GOOGLE_IOS_CLIENT_ID": "962786620472-a6h2f9trv9j9mt543253g123u2hfhet6.apps.googleusercontent.com",
+      "EXPO_PUBLIC_GOOGLE_WEB_CLIENT_ID": "962786620472-a1gemh2ltq7fu7kotl962no4ujm4764j.apps.googleusercontent.com",
+            "EXPO_PUBLIC_PRIVACY_POLICY_URL":"https://bohdankvtdev.github.io/hrtcallendar/privacy.html",
+"EXPO_PUBLIC_TERMS_OF_SERVICE_URL":"https://bohdankvtdev.github.io/hrtcallendar/terms.html"
+      }
+    },
+    "production": {
+      "autoIncrement": true,
+      "env": {
+        "EXPO_PUBLIC_API_URL": "https://hrt-calendar-api.bohdankvtdev.workers.dev/api",
+        "EXPO_PUBLIC_API_HEALTH_URL": "https://hrt-calendar-api.bohdankvtdev.workers.dev/health",
+        "EXPO_PUBLIC_NEON_CONSOLE_URL": "https://console.neon.tech/",
+        "EXPO_PUBLIC_RENDER_DASHBOARD_URL": "https://hrt-calendar-api.bohdankvtdev.workers.dev/",
+            "EXPO_PUBLIC_GOOGLE_IOS_CLIENT_ID": "962786620472-a6h2f9trv9j9mt543253g123u2hfhet6.apps.googleusercontent.com",
+      "EXPO_PUBLIC_GOOGLE_WEB_CLIENT_ID": "962786620472-a1gemh2ltq7fu7kotl962no4ujm4764j.apps.googleusercontent.com",
+      "EXPO_PUBLIC_PRIVACY_POLICY_URL":"https://bohdankvtdev.github.io/hrtcallendar/privacy.html",
+"EXPO_PUBLIC_TERMS_OF_SERVICE_URL":"https://bohdankvtdev.github.io/hrtcallendar/terms.html"
+      }
+    }
+  },
+  "submit": {
+    "production": {}
+  }
+}

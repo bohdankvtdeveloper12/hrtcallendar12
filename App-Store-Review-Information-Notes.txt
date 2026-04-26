@@ -1,0 +1,30 @@
+HRT Calendar — App Review Information (Notes)
+Bundle ID: com.bohdandev.MyCalendarApp
+
+2) PURPOSE, PROBLEM, VALUE
+HRT Calendar helps people plan hormone-related care: medication/supplement timing, a Today schedule view, a Board canvas for layout and notes, and a month Plan view (copy a day to other dates). It addresses easy-to-forget routines with one place for user-entered data and optional local reminders; optional sign-in for cloud-backed features. Intended for personal wellness/organization only — not professional medical advice, diagnosis, or treatment.
+
+3) HOW TO TEST & ACCESS
+Quickest: on Login or Register, tap “Continue as guest” (no password) — server-backed guest, full main flow.
+Alternatives: new email registration; **Sign in with Apple** (Guideline 4.8 — native on iPhone/iPad; appears above Google when available); or “Continue with Google”. If Google is unavailable, use guest, email, or Apple.
+Review login (replace before submit if you require email testing):
+Email: [REPLACE]
+Password: [REPLACE]
+Main tabs: Today (day overview/schedule), Board (plan canvas), Plan (month calendar, copy to other days, range summary), Account (settings, theme, reminders, legal, cloud account delete, support). Account → Reminders & notifications — optional dose/plan local reminders; iOS may prompt for notification permission. Not third-party ad notifications.
+
+4) EXTERNAL SERVICES
+HTTPS API on Cloudflare Workers. PostgreSQL-compatible DB (e.g. Neon) only via API, not from client. **Sign in with Apple** and Google Sign-In (OAuth) for auth. Secure storage for session tokens. expo-notifications for user-enabled local reminders. Expo EAS for builds. Privacy/Terms via URLs linked in the app. No in-app purchases, subscription SDKs, or payment processors in this build.
+
+5) REGIONS
+Same app behavior in all supported regions; no region-locked features or content. Uptime and network may vary.
+
+6) REGULATED INDUSTRY
+Consumer scheduling/reminder app with optional cloud sync — not a regulated medical device, clinical decision system, or pharmacy. Users enter their own information; the app does not prescribe. No special healthcare license is claimed. Contact developer via App Store / in-app support if specific attestations are required.
+
+7) IPAD SCREENSHOTS (Guideline 2.3.3)
+App Store Connect → Previews and Screenshots → **View All Sizes in Media Manager** → iPad. Replace login-only shots with **in-app** frames after signing in (guest is fine): e.g. **Today** schedule, **Plan** month view, **Board** canvas, and **Account** — same UI the user sees on iPad Air. Simulator: iPad Air 11-inch (M3) or matching size class, capture from device frame or Cmd+S in Simulator.
+
+8) REPLY TO APP REVIEW (Guideline 4.8) — paste in Resolution Center if useful
+The app offers **Sign in with Apple** on Login and Register (above other third-party sign-in). Sign in with Apple meets Guideline 4.8: it limits account data to name and email, lets the user hide their real email via Apple’s private relay, and does not use app interactions for third-party advertising. The API verifies Apple identity tokens server-side (`POST /auth/apple`).
+
+Reference: test current build on a real device; keep review credentials current; store screenshots should show in-app UI; this build has no auto-renewable subscriptions; iOS permission strings should match actual use (e.g. notifications for reminders).
